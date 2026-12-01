@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOID HARVEST — arcade harvester</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="cabinet">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hud">
+    <div id="hud-lives" class="hud-box">♥♥♥</div>
+    <div id="hud-score" class="hud-box">SCORE 000000</div>
+    <div id="hud-wave" class="hud-box">WAVE 1</div>
+  </div>
+  <div id="overlay"></div>
+  <div id="hint">WASD / ARROWS or MOUSE to fly &nbsp;·&nbsp; SPACE / CLICK to DASH &nbsp;·&nbsp; M to mute &nbsp;·&nbsp; ENTER to start</div>
+</div>
+<script src="audio.js"></script>
+<script src="entities.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

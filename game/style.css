@@ -1,0 +1,50 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #05060f; }
+body {
+  display: flex; align-items: center; justify-content: center;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: #e8f6ff; overflow: hidden;
+}
+#cabinet {
+  position: relative; width: 960px; max-width: 100vw;
+  border: 3px solid #2b3a6e; border-radius: 14px;
+  box-shadow: 0 0 60px rgba(80, 140, 255, .35), inset 0 0 40px rgba(40, 80, 200, .25);
+  background: #070a1a; overflow: hidden;
+}
+#game { display: block; width: 100%; height: auto; background: #05060f; cursor: crosshair; }
+#hud {
+  position: absolute; top: 0; left: 0; right: 0;
+  display: flex; justify-content: space-between; align-items: flex-start;
+  padding: 10px 14px; pointer-events: none;
+  font-weight: 800; letter-spacing: .08em;
+}
+.hud-box {
+  background: rgba(5, 10, 30, .72); border: 1px solid rgba(120, 180, 255, .45);
+  border-radius: 8px; padding: 6px 12px; font-size: 17px; text-shadow: 0 0 8px rgba(90, 180, 255, .8);
+}
+#hud-lives { color: #ff5d7a; min-width: 92px; text-align: left; }
+#hud-score { color: #ffe45e; font-size: 20px; }
+#hud-wave { color: #7df9c8; min-width: 92px; text-align: right; }
+#overlay {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center;
+  pointer-events: none; padding: 20px;
+}
+#overlay h1 {
+  font-size: 64px; letter-spacing: .12em; color: #8ef5ff;
+  text-shadow: 0 0 24px #19c3ff, 0 0 60px rgba(25, 195, 255, .6);
+}
+#overlay h2 { font-size: 26px; color: #ffe45e; margin-top: 6px; letter-spacing: .06em; }
+#overlay p { font-size: 17px; line-height: 1.55; color: #cfe6ff; margin-top: 14px; max-width: 560px; }
+#overlay .big { font-size: 30px; color: #ff5d7a; font-weight: 800; margin-top: 8px; }
+#overlay .go { color: #ff5d7a; text-shadow: 0 0 24px #ff2d55; }
+#overlay kbd {
+  background: #1b2a55; border: 1px solid #4d6fc4; border-bottom-width: 3px;
+  border-radius: 6px; padding: 2px 8px; font-family: inherit; font-size: 14px;
+}
+#hint {
+  position: absolute; bottom: 0; left: 0; right: 0; text-align: center;
+  font-size: 13px; letter-spacing: .05em; color: #8fa8d8;
+  padding: 8px 10px; background: linear-gradient(transparent, rgba(5, 8, 20, .85));
+  pointer-events: none;
+}
